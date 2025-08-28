@@ -1,16 +1,24 @@
-## Hi there 👋
+# 👋 Hi, I’m Loris
 
-<!--
-**roncarino/roncarino** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile!  
+I’m a **Full Stack Developer** passionate about building scalable web applications and crafting clean, maintainable code.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🏉 A little about me
+- 🏉 Rugby enthusiast — teamwork, strategy, and persistence on the field inspire how I code.
+- 💻 Backend lover — PHP & Laravel are my main tools of choice.
+- 🖥️ UI/UX oriented — I enjoy working with **Filament** to build elegant admin panels and dashboards.
+- 🚀 Always learning — from new frameworks to improving best practices in software architecture.
+
+---
+
+## 🛠️ Tech Stack
+- **Languages**: PHP, JavaScript, TypeScript, SQL  
+- **Frameworks & Tools**: Laravel, Filament, Scramble, Livewire, Vue.js  
+- **Databases**: MySQL, PostgreSQL  
+- **Other**: REST APIs, E-commerce solutions, Git, Docker  
+
+---
+
+✨ *"Like rugby, coding is about teamwork, strategy, and pushing forward one step at a time."*
